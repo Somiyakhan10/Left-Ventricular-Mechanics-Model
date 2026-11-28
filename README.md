@@ -35,34 +35,9 @@ The study computes standard cardiac indices (EDV, ESV, stroke volume, ejection f
 8. **Plausibility screen and numerical verification** – indicative physiological windows, mass balance, time-step convergence and regional identities.
 9. **Export** – figures, CSV tables and an animation.
 
-## Model Summary
 
-| Component | Equation |
-|---|---|
-| LV pressure | `P(V,t) = e(t)·Ees·(V−V0) + (1−e(t))·A·(exp(B(V−V0))−1)` |
-| Activation | double-Hill function, normalised to a peak of 1 |
-| Valves | ideal diodes with small open resistance |
-| Arterial load | 3-element Windkessel (Zc, C, Rp) |
-| Integration | fixed-step RK4 with a stability-based step guard |
-| Geometry | truncated ellipsoid, incompressible wall, thickness follows volume |
 
-## Folder Structure
 
-```
-LV_Mechanics_Project/
-├── main_LV_project.m     # Master script: run this
-├── config/               # lv_config.m: parameters, scenarios, reference windows, plot settings
-├── functions/            # One file per equation or analysis step
-├── figures/              # Generated figures and animation (created on run)
-├── results/              # Generated CSV tables and .mat file (created on run)
-└── docs/                 # Methodology notes, Python cross-check, README images
-```
-
-## Requirements
-
-- MATLAB **R2020a or newer**
-- **No toolboxes required**
-- Run time: a few minutes
 
 ## How to Run
 
@@ -74,32 +49,34 @@ Set `cfg.plot.visible = 'off'` in `config/lv_config.m` for headless runs.
 
 ## Main Outputs
 
-The script exports all outputs automatically to `figures/` (600 dpi PNG, vector PDF, `.fig`) and `results/` (CSV tables and `full_results.mat`). It also writes an `.mp4` animation of the beating heart.
+The script exports all outputs automatically to `figures/` (600 dpi PNG, vector PDF, `.fig`) and `results/` (CSV tables and `full_results.mat`). It also writes an `.mp4` animation of the beating heart. 
+
+*(Note: The sample images below show what the script generates. If you clone this repository and run the code, these plots will be automatically generated and saved in your `figures/` folder).*
 
 ### 1. Pressure–volume loops
 Pressure–volume loops for all four conditions, with end-diastolic and end-systolic points marked.
 
-![PV loops](docs/images/fig01_pv_loops.png)
+![PV loops](figures/fig01_pv_loops.png)
 
 ### 2. Pressure, volume and flow waveforms
 LV pressure, LV volume, aortic pressure, valve flows and the elastance activation function across the cardiac cycle.
 
-![Waveforms](docs/images/fig02_waveforms.png)
+![Waveforms](figures/fig02_waveforms.png)
 
 ### 3. Local sensitivity heatmaps
 Percentage change in each output per percentage change in each parameter, for all four conditions.
 
-![Sensitivity heatmaps](docs/images/fig04_sensitivity_oat_heatmaps.png)
+![Sensitivity heatmaps](figures/fig04_sensitivity_oat_heatmaps.png)
 
 ### 4. Stiffness × contractility response surfaces
 Stroke volume, ejection fraction, end-diastolic volume and stroke work as functions of contractility and passive stiffness.
 
-![Response surfaces](docs/images/fig09_response_surfaces_stiffness_contractility.png)
+![Response surfaces](figures/fig09_response_surfaces_stiffness_contractility.png)
 
 ### 5. Regional 17-segment model with AHA bullseye maps
 Regional contractility, stroke-work share and peak wall stress, shown on the 3D shell and as AHA-style bullseye plots. The regional deficit shown is **synthetic**.
 
-![Regional model](docs/images/fig12_regional_model.png)
+![Regional model](figures/fig12_regional_model.png)
 
 ### All exported figures
 
