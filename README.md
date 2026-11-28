@@ -1,4 +1,4 @@
-<img width="4492" height="2850" alt="fig12_regional_model (1)" src="https://github.com/user-attachments/assets/19abdee9-ea6b-482b-9342-22dcd442a72a" /># Patient-Specific Left Ventricular Mechanics and Cardiac Function Modeling
+
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-R2020a%2B-orange) ![Toolboxes](https://img.shields.io/badge/toolboxes-none-blue) ![Data](https://img.shields.io/badge/data-synthetic-lightgrey)
 
