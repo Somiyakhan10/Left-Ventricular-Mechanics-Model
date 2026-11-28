@@ -1,4 +1,4 @@
-# Patient-Specific Left Ventricular Mechanics and Cardiac Function Modeling
+<img width="4492" height="2850" alt="fig12_regional_model (1)" src="https://github.com/user-attachments/assets/19abdee9-ea6b-482b-9342-22dcd442a72a" /># Patient-Specific Left Ventricular Mechanics and Cardiac Function Modeling
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-R2020a%2B-orange) ![Toolboxes](https://img.shields.io/badge/toolboxes-none-blue) ![Data](https://img.shields.io/badge/data-synthetic-lightgrey)
 
@@ -56,27 +56,32 @@ The script exports all outputs automatically to `figures/` (600 dpi PNG, vector 
 ### 1. Pressure–volume loops
 Pressure–volume loops for all four conditions, with end-diastolic and end-systolic points marked.
 
-![PV loops](figures/fig01_pv_loops.png)
+<img width="2883" height="2440" alt="fig01_pv_loops" src="https://github.com/user-attachments/assets/e248ec12-4094-45b5-8c9f-38da4f5d47ea" />
+
 
 ### 2. Pressure, volume and flow waveforms
 LV pressure, LV volume, aortic pressure, valve flows and the elastance activation function across the cardiac cycle.
 
-![Waveforms](figures/fig02_waveforms.png)
+<img width="3976" height="3452" alt="fig02_waveforms" src="https://github.com/user-attachments/assets/c3f34adc-d41a-4c2e-b22a-939ca168ebc8" />
+
 
 ### 3. Local sensitivity heatmaps
 Percentage change in each output per percentage change in each parameter, for all four conditions.
 
-![Sensitivity heatmaps](figures/fig04_sensitivity_oat_heatmaps.png)
+<img width="4482" height="3669" alt="fig04_sensitivity_oat_heatmaps" src="https://github.com/user-attachments/assets/d37704a5-e80b-4ece-8ebd-5ebacc8f35c5" />
+
 
 ### 4. Stiffness × contractility response surfaces
 Stroke volume, ejection fraction, end-diastolic volume and stroke work as functions of contractility and passive stiffness.
 
-![Response surfaces](figures/fig09_response_surfaces_stiffness_contractility.png)
+<img width="4340" height="3462" alt="fig10_response_surfaces_arterial_load" src="https://github.com/user-attachments/assets/c0592072-15dd-4881-9145-97a3784aae20" />
+
 
 ### 5. Regional 17-segment model with AHA bullseye maps
 Regional contractility, stroke-work share and peak wall stress, shown on the 3D shell and as AHA-style bullseye plots. The regional deficit shown is **synthetic**.
 
-![Regional model](figures/fig12_regional_model.png)
+<img width="4492" height="2850" alt="fig12_regional_model (1)" src="https://github.com/user-attachments/assets/40ebb5d7-b025-46e7-9ea5-ea04ddf43a14" />
+
 
 ### All exported figures
 
@@ -120,6 +125,4 @@ These values follow from the chosen synthetic parameters and compensatory preloa
 
 Cardiac MRI volumes, LV mass, wall thickness, LGE (scar) maps and strain, together with cuff blood pressure, could calibrate the volume, geometry, resistance/compliance and regional parameters. They would need to be fitted with uncertainty quantification and validated on held-out data before any result is called patient-specific.
 
-## License
 
-Add your preferred license here (for example MIT).
