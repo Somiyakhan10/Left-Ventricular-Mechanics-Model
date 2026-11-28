@@ -47,11 +47,11 @@ The study computes standard cardiac indices (EDV, ESV, stroke volume, ejection f
 
 Set `cfg.plot.visible = 'off'` in `config/lv_config.m` for headless runs.
 
+
+
 ## Main Outputs
 
-The script exports all outputs automatically to `figures/` (600 dpi PNG, vector PDF, `.fig`) and `results/` (CSV tables and `full_results.mat`). It also writes an `.mp4` animation of the beating heart. 
-
-*(Note: The sample images below show what the script generates. If you clone this repository and run the code, these plots will be automatically generated and saved in your `figures/` folder).*
+The script exports all outputs automatically to `figures/` (600 dpi PNG, vector PDF, `.fig`) and `results/` (CSV tables and `full_results.mat`). It also writes an `.mp4` animation of the beating heart.
 
 ### 1. Pressure–volume loops
 Pressure–volume loops for all four conditions, with end-diastolic and end-systolic points marked.
